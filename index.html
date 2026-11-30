@@ -1,160 +1,100 @@
-
 <!doctype html>
 <html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Andrew Odeyemi's cloud engineering and cybersecurity portfolio featuring hands-on AWS projects, Amazon S3, IAM security testing, and AWS Amplify.">
-  <title>Andrew Odeyemi | Cloud Engineering & Security</title>
+  <meta name="theme-color" content="#0b1220">
+  <meta name="description" content="Andrew Odeyemi — AWS cloud engineering portfolio. Explore a deployed AWS Amplify website, Amazon S3 and IAM security lab, architecture, and technical documentation.">
+  <title>Andrew Odeyemi | AWS Cloud & Security Portfolio</title>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <header class="wrap">
-    <a class="name" href="./">Andrew Odeyemi</a>
-    <nav aria-label="Main navigation">
-      <a href="#projects">Projects</a>
-      <a href="#about-heading">About</a>
-      <a href="https://github.com/sokajnr" target="_blank" rel="noopener noreferrer">GitHub</a>
-    </nav>
+  <a class="skip-link" href="#content">Skip to content</a>
+  <header class="site-header">
+    <div class="container nav-shell">
+      <a class="brand" href="#top" aria-label="Andrew Odeyemi home"><span class="brand-mark">AO</span><span>Andrew Odeyemi<span class="brand-sub">Cloud & Security</span></span></a>
+      <nav aria-label="Main navigation">
+        <a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#about">About</a><a href="#contact">Contact</a>
+        <a class="nav-github" href="https://github.com/sokajnr" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+      </nav>
+    </div>
   </header>
 
-  <main class="wrap">
-    <section class="hero" aria-labelledby="intro">
-      <p class="eyebrow">Cloud Engineering | AWS | Cybersecurity</p>
-      <h1 id="intro">Andrew Odeyemi</h1>
-      <p class="intro">
-        Cybersecurity Technology graduate building practical experience
-        in AWS cloud infrastructure, identity and access management,
-        cloud security, and deployment automation.
-      </p>
-      <a class="button" href="#projects">Explore My Projects</a>
+  <main id="content">
+    <section class="hero container" id="top" aria-labelledby="hero-heading">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="pulse" aria-hidden="true"></span> AWS CLOUD ENGINEERING PORTFOLIO</p>
+        <h1 id="hero-heading">Building secure,<br><span class="gradient-text">practical cloud solutions.</span></h1>
+        <p class="lead">I'm Andrew Odeyemi, a Cybersecurity Technology graduate documenting hands-on AWS infrastructure, identity and access management, and cloud deployment projects—along with what I've tested and what comes next.</p>
+        <div class="actions">
+          <a class="button primary" href="#projects">Explore projects <span aria-hidden="true">↘</span></a>
+          <a class="button secondary" href="https://github.com/sokajnr/cloud-engineering-portfolio" target="_blank" rel="noopener noreferrer">View source ↗</a>
+        </div>
+        <div class="hero-facts" aria-label="Portfolio facts"><div><strong>2</strong><span>Documented projects</span></div><div><strong>AWS</strong><span>Infrastructure & security</span></div><div><strong>2026</strong><span>UMGC graduate</span></div></div>
+      </div>
+      <div class="architecture-card" aria-label="Illustrative cloud infrastructure diagram">
+        <div class="architecture-top"><span class="window-dots"><i></i><i></i><i></i></span><span>cloud-architecture / overview</span><span class="chip">REFERENCE DESIGN</span></div>
+        <div class="arch-body">
+          <div class="arch-node arch-main"><span class="node-symbol">☁</span><div><strong>AWS Cloud</strong><small>Identity · Storage · Hosting</small></div></div>
+          <div class="branch-line"></div>
+          <div class="arch-row">
+            <div class="arch-node"><span class="node-icon">ID</span><strong>IAM</strong><small>Least privilege</small></div>
+            <div class="arch-node"><span class="node-icon">S3</span><strong>Amazon S3</strong><small>Private storage</small></div>
+            <div class="arch-node"><span class="node-icon">↗</span><strong>Amplify</strong><small>Website hosting</small></div>
+          </div>
+          <div class="arch-note"><span class="dot"></span> Documented configurations and deployments; see each project's validation status</div>
+        </div>
+      </div>
     </section>
 
-    <section id="projects" aria-labelledby="projects-heading">
-      <h2 id="projects-heading">Cloud Engineering Projects</h2>
-
-      <!-- PROJECT 1: AWS CLOUD SECURITY LAB -->
-      <article>
-        <p class="eyebrow">AWS Security | IAM Testing Completed</p>
-        <h3>AWS Cloud Security Lab — Amazon S3 & IAM</h3>
-
-        <p>
-          Designed and configured a private Amazon S3 bucket
-          with Block Public Access enabled, disabled ACLs,
-          and server-side encryption using SSE-S3.
-        </p>
-
-        <p>
-          Developed a custom IAM read-only policy following
-          the principle of least privilege and created an
-          Amazon EC2-trusted IAM role with permissions
-          restricted to a designated S3 bucket.
-        </p>
-
-        <p>
-          <strong>Security Validation:</strong>
-          Completed four AWS IAM Policy Simulator tests.
-          ListBucket and GetObject returned Allowed,
-          while PutObject and DeleteObject returned Denied,
-          matching the expected permission behavior.
-        </p>
-
-        <p>
-          <strong>Testing Scope:</strong>
-          Preliminary IAM simulation completed.
-          Bucket-specific authorization and live EC2
-          workload access have not yet been verified.
-          An AWS Organizations SCP restriction was
-          also observed during testing.
-        </p>
-
-        <p>
-          <strong>Technologies:</strong>
-          Amazon S3, AWS IAM, IAM Roles, IAM Policies,
-          IAM Policy Simulator, JSON, Cloud Security
-        </p>
-
-        <p>
-          <strong>Status:</strong>
-          Infrastructure configured and four preliminary
-          IAM security tests completed. Runtime validation pending.
-        </p>
-
-        <a
-          class="button"
-          href="https://github.com/sokajnr/cloud-engineering-portfolio/tree/main/projects/aws-cloud-security-lab"
-          target="_blank"
-          rel="noopener noreferrer">
-          View Project on GitHub
-        </a>
-      </article>
-
-      <!-- PROJECT 2: AWS AMPLIFY PORTFOLIO -->
-      <article>
-        <p class="eyebrow">AWS Amplify | Deployed Successfully</p>
-        <h3>Professional Cloud Portfolio on AWS</h3>
-
-        <p>
-          Deployed a professional cloud portfolio website using
-          AWS Amplify Hosting and GitHub integration.
-        </p>
-
-        <p>
-          Configured GitHub-connected deployment to publish
-          website updates automatically through AWS Amplify.
-        </p>
-
-        <p>
-          <strong>Technologies:</strong>
-          AWS Amplify, GitHub, HTML, CSS, HTTPS
-        </p>
-
-        <a
-          class="button"
-          href="https://github.com/sokajnr/cloud-engineering-portfolio"
-          target="_blank"
-          rel="noopener noreferrer">
-          View Source Code
-        </a>
-      </article>
+    <section class="section section-tinted" id="projects" aria-labelledby="projects-heading">
+      <div class="container">
+        <div class="section-header"><div><p class="eyebrow">SELECTED WORK</p><h2 id="projects-heading">Projects with evidence, not just claims.</h2></div><p>Every project includes its architecture, tools, scope, and remaining validation work.</p></div>
+        <div class="project-grid">
+          <article class="project-card">
+            <div class="project-top"><span class="project-index">01 / CLOUD SECURITY</span><span class="status in-progress">Partially validated</span></div>
+            <div class="project-art security-art" aria-hidden="true"><div class="art-lock">▣</div><div class="art-grid"></div><span>S3 / IAM</span></div>
+            <div class="project-content">
+              <h3>Secure Amazon S3 & IAM Lab</h3>
+              <p>Configured private object storage with Block Public Access, ACLs disabled, SSE-S3 encryption and a bucket-scoped read-only IAM policy with an EC2-trusted role.</p>
+              <p class="evidence"><strong>Evidence:</strong> Four preliminary IAM Policy Simulator decisions matched expected read-only behavior. Explicit resource and live workload validation remain pending.</p>
+              <div class="tags"><span>Amazon S3</span><span>AWS IAM</span><span>JSON</span><span>Least privilege</span></div>
+              <a class="text-link" href="projects/aws-cloud-security-lab/README.md">Read the case study <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+          <article class="project-card">
+            <div class="project-top"><span class="project-index">02 / CLOUD HOSTING</span><span class="status complete">Deployed</span></div>
+            <div class="project-art hosting-art" aria-hidden="true"><div class="browser-mini"><span>● ● ●</span><div class="browser-mini-content"><div></div><div></div><div></div></div></div><span>AMPLIFY / GITHUB</span></div>
+            <div class="project-content">
+              <h3>Cloud Portfolio on AWS Amplify</h3>
+              <p>Developed a responsive, static portfolio using HTML and CSS and connected the GitHub repository to AWS Amplify Hosting for an HTTPS-hosted website.</p>
+              <p class="evidence"><strong>Evidence:</strong> Public repository with source files and a deployed site. GitHub-connected publishing is configured; check the Amplify console for individual deploy outcomes.</p>
+              <div class="tags"><span>AWS Amplify</span><span>GitHub</span><span>HTML</span><span>CSS</span></div>
+              <a class="text-link" href="projects/aws-amplify-portfolio/README.md">Read the case study <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+        </div>
+        <div class="roadmap"><div><p class="eyebrow">NEXT BUILD</p><h3>Growing the portfolio with real validation.</h3><p>Upcoming work includes resource-specific S3/IAM tests, authorized EC2 role validation, and a secure VPC reference implementation. These are planned, not completed deployments.</p></div><a class="button secondary" href="ROADMAP.md">See project roadmap ↗</a></div>
+      </div>
     </section>
 
-    <section class="about" aria-labelledby="about-heading">
-      <h2 id="about-heading">About Me</h2>
+    <section class="section" id="skills" aria-labelledby="skills-heading"><div class="container">
+      <div class="section-header"><div><p class="eyebrow">TECHNICAL TOOLKIT</p><h2 id="skills-heading">Tools behind the work.</h2></div><p>Hands-on portfolio tools and broader academic exposure, explicitly differentiated.</p></div>
+      <div class="skills-grid">
+        <div class="skill-card"><span class="skill-label">01</span><h3>Cloud & infrastructure</h3><p>Amazon S3, AWS Amplify, AWS IAM, EC2 concepts, cloud hosting and permissions design.</p></div>
+        <div class="skill-card"><span class="skill-label">02</span><h3>Security fundamentals</h3><p>Least privilege, access controls, private storage, SSE-S3 encryption and policy simulation.</p></div>
+        <div class="skill-card"><span class="skill-label">03</span><h3>Development workflow</h3><p>GitHub, HTML, CSS, JSON policies, version control and technical documentation.</p></div>
+        <div class="skill-card"><span class="skill-label">04</span><h3>Academic exposure</h3><p>Amazon EFS, VPC concepts, network architecture and cloud infrastructure coursework.</p></div>
+      </div>
+    </div></section>
 
-      <p>
-        I earned my Bachelor of Science in Cybersecurity Technology
-        from the University of Maryland Global Campus in May 2026.
-      </p>
+    <section class="section about-section" id="about" aria-labelledby="about-heading"><div class="container about-grid">
+      <div><p class="eyebrow">ABOUT ME</p><h2 id="about-heading">From operations to the cloud.</h2></div>
+      <div><p class="about-lead">I'm Andrew Odeyemi, a May 2026 graduate of the University of Maryland Global Campus with a B.S. in Cybersecurity Technology.</p><p>My professional background spans business analysis, Agile team coordination, and security operations. I'm translating that experience into hands-on cloud engineering skills through small, documented AWS projects with clearly stated outcomes and limitations.</p><p>I’m especially interested in entry-level cloud operations, cloud engineering, technical program analysis and security-focused infrastructure roles.</p><div class="tags"><span>B.S. Cybersecurity Technology</span><span>PSM I</span><span>ICP-ATF</span></div></div>
+    </div></section>
 
-      <p>
-        My academic experience includes hands-on AWS labs involving
-        Amazon EC2, Amazon EFS, and cloud infrastructure.
-      </p>
-
-      <p>
-        I am expanding my technical portfolio through practical
-        cloud security projects focused on secure infrastructure,
-        identity and access management, and AWS security best practices.
-      </p>
-
-      <p>
-        My professional interests include cloud engineering,
-        cloud security, cybersecurity, and infrastructure operations.
-      </p>
-
-      <a
-        class="button"
-        href="https://github.com/sokajnr"
-        target="_blank"
-        rel="noopener noreferrer">
-        Explore My GitHub
-      </a>
-    </section>
+    <section class="section contact-section" id="contact" aria-labelledby="contact-heading"><div class="container contact-box"><p class="eyebrow">LET'S CONNECT</p><h2 id="contact-heading">Looking for someone who documents the details?</h2><p>Explore my code and project notes, or reach out about cloud, security, and technical operations opportunities.</p><div class="actions"><a class="button primary" href="https://github.com/sokajnr" target="_blank" rel="noopener noreferrer">Visit GitHub ↗</a><a class="button secondary" href="mailto:andrewodeyemi24@gmail.com">Email me ↗</a></div></div></section>
   </main>
-
-  <footer class="wrap">
-    <p>© 2026 Andrew Odeyemi | Cloud Engineering & Cybersecurity</p>
-  </footer>
+  <footer class="site-footer"><div class="container footer-inner"><span>© 2026 Andrew Odeyemi</span><span>Designed and documented with care · <a href="https://github.com/sokajnr/cloud-engineering-portfolio" target="_blank" rel="noopener noreferrer">Source on GitHub ↗</a></span></div></footer>
 </body>
 </html>
