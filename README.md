@@ -1,19 +1,52 @@
-# Andrew Odeyemi | AWS Cloud Portfolio
+# Andrew Odeyemi | AWS Cloud Engineering Portfolio
 
-Open index.html in a browser to preview the site. HTML contains the text and sections. CSS controls the layout and colors. No build tools are required.
+**Live site:** https://main.d229ku10psc718.amplifyapp.com  
+**GitHub:** https://github.com/sokajnr  
+**Focus:** AWS cloud infrastructure • identity & access management • security fundamentals • technical documentation
 
-## Put the files on GitHub
+A public, hands-on portfolio documenting what I configured, tested, and learned while developing AWS cloud engineering skills. Projects are **clearly labeled by validation status**; no project is presented as production-ready without evidence.
 
-1. At https://github.com/new, create a repository named cloud-portfolio under sokajnr. Choose Public if you want employers to see the code. Initialize it with a README.
-2. Unzip the project and use Add file → Upload files. Upload index.html, styles.css, and README.md at the root of the repository. Commit the changes.
+## Featured projects
 
-## Publish on AWS
+| Project | What it demonstrates | Status | Documentation |
+| --- | --- | --- | --- |
+| [Secure Amazon S3 & IAM Lab](projects/aws-cloud-security-lab/README.md) | Private S3 storage, SSE-S3, public-access blocking, IAM read-only policy, EC2 service role, preliminary policy simulation | Configured; simulator checks recorded; live validation pending | [Case study](projects/aws-cloud-security-lab/README.md) |
+| [AWS Amplify Portfolio](projects/aws-amplify-portfolio/README.md) | Responsive static website, source control, GitHub-connected AWS Amplify hosting, HTTPS | Deployed; per-commit deployment verification recommended | [Case study](projects/aws-amplify-portfolio/README.md) |
 
-1. Sign in to your AWS account and open Amplify Hosting. Review AWS Amplify pricing before deploying.
-2. Create a new app, select GitHub, and authorize access to just cloud-portfolio. Select the repository and its main branch.
-3. Leave the build command empty and set the build output directory to / (the repository root). Save and deploy.
-4. Open the generated HTTPS link in a private browser window. Check that the page styles load and both navigation links work.
-5. Edit the deployment status and description in index.html after verifying deployment. Commit that edit on GitHub, then confirm Amplify publishes the change. Use the verified AWS URL on your résumé.
+See [ROADMAP.md](ROADMAP.md) for planned projects and validation tasks.
 
-AWS walkthrough: https://builder.aws.com/content/3LOwx6ofpPdaX6dKye9ZLNdvXl7
-AWS pricing: https://aws.amazon.com/amplify/pricing/
+## Technology
+
+- **Hands-on in this repository:** Amazon S3, IAM, IAM Policy Simulator, AWS Amplify, HTML, CSS, GitHub, JSON
+- **Academic lab exposure:** Amazon EC2, Amazon EFS, cloud architecture and networking fundamentals
+- **Engineering practices:** least privilege, secure defaults, clear limitations, version control, documentation
+
+## How the website works
+
+The site is a lightweight static application using plain HTML and CSS:
+
+- `index.html` — portfolio content and accessible semantic structure
+- `styles.css` — responsive design, components, and mobile styling
+- `projects/` — individual case studies
+- `ROADMAP.md` — planned enhancements and acceptance criteria
+
+To preview locally, open `index.html` in a browser. No package installation or build command is needed.
+
+## Hosting and publishing
+
+This repository is connected to **AWS Amplify Hosting** on the `main` branch. When Amplify detects a new commit and the deployment succeeds, the published site should update automatically. Check **AWS Console → Amplify → Hosting → Deployments** to confirm each deployment; a GitHub commit alone does not prove successful deployment.
+
+Live site: https://main.d229ku10psc718.amplifyapp.com
+
+## Security and transparency
+
+- No AWS access keys, secrets, account numbers, or live infrastructure credentials are required in this repository.
+- Code samples and architecture diagrams are **reference material**, not evidence of production infrastructure.
+- The S3/IAM lab documents the four preliminary simulator results and explicitly notes that resource-specific authorization and live EC2 access have **not** been verified.
+- Test and deployment claims should be supported by reproducible steps or sanitized evidence.
+
+## About
+
+**Andrew Odeyemi** — B.S., Cybersecurity Technology, University of Maryland Global Campus (May 2026). Professional background in business analysis, Agile coordination, and security operations.
+
+[Live portfolio](https://main.d229ku10psc718.amplifyapp.com) · [GitHub profile](https://github.com/sokajnr)
