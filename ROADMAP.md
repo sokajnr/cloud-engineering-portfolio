@@ -30,7 +30,7 @@ This roadmap is a list of **planned work**, not a claim of completed deployments
 - [ ] Add safe, reproducible monitoring steps and sample screenshots.
 - [ ] Explore a basic infrastructure-as-code example (Terraform or CloudFormation).
 - [ ] Document `plan`/review, deployment, rollback and cleanup.
-- [ ] Add CI validation for repository HTML and link integrity.
+- [x] Add a dependency-free static-site quality script and GitHub Actions workflow (check CI run status after commit).
 
 **Definition of done:** source files, clear setup guide, test evidence, and cost/security review.
 
