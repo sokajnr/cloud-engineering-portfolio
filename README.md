@@ -4,7 +4,7 @@
 **GitHub:** https://github.com/sokajnr  
 **Focus:** AWS cloud infrastructure • identity & access management • security fundamentals • technical documentation
 
-A public, hands-on portfolio documenting what I configured, tested, and learned while developing AWS cloud engineering skills. Projects are **clearly labeled by validation status**; no project is presented as production-ready without evidence.
+A public, hands-on portfolio documenting what I configured, tested, and learned while developing AWS cloud engineering skills. The website also highlights my separate Scrum Master, business analysis, and healthcare operations experience. Projects are **clearly labeled by validation status**; no project is presented as production-ready without evidence.
 
 ## Featured projects
 
@@ -29,8 +29,14 @@ The site is a lightweight static application using plain HTML and CSS:
 - `styles.css` — responsive design, components, and mobile styling
 - `projects/` — individual case studies
 - `ROADMAP.md` — planned enhancements and acceptance criteria
+- `scripts/check-site.mjs` — dependency-free local static-site quality checks
+- `.github/workflows/site-checks.yml` — automatic checks for main-branch commits and pull requests
 
 To preview locally, open `index.html` in a browser. No package installation or build command is needed.
+
+## Site checks
+
+Run `node scripts/check-site.mjs` locally. GitHub Actions runs the same check on pushes and pull requests to `main`. The check covers HTML navigation anchors, duplicate IDs, internal file links, external link attributes and portfolio sections. It **does not** prove AWS Amplify deployed, validate live cloud resources or replace manual accessibility testing.
 
 ## Hosting and publishing
 
